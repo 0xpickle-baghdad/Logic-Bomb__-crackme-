@@ -8,7 +8,7 @@ The educational file simulates String obfuscation and Anti-Debugging.
 
 And a small easter egg ;).
 
-#Sha256sum
+# Sha256sum
 '''
 bd537645a5fe27f74697cd549a88dc1c7638f2e6de2ed4ed754960cac56d1f9b bin
 '''
